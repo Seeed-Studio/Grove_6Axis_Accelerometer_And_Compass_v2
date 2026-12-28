@@ -33,7 +33,7 @@
     to pass this function both a magneto and acceleration array.
 
     Headings are calculated as specified in AN3192:
-    http://www.sparkfun.com/datasheets/Sensors/Magneto/Tilt%20Compensated%20Compass.pdf
+    https://www.st.com/resource/en/application_note/an3192-using-lsm303dlh-for-a-tilt-compensated-electronic-compass-stmicroelectronics.pdf
 */
 
 /*
